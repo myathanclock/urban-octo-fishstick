@@ -1,9 +1,9 @@
 {
-  "version": "1.2.3",
-  "url": "https://github.com/myathanclock/urban-octo-fishstick/releases/download/v1.2.3-v1/firmware-v1.2.3-v1.bin.enc",
-  "size": 1806064,
-  "sha256": "83dca4625d359750dfe396b05ae62af37e35bcc9a384eff7c6171e40026423d8",
-  "rollout_percent": 100,
+  "version": "1.2.4",
+  "url": "https://github.com/myathanclock/urban-octo-fishstick/releases/download/v1.2.4-v1/firmware-v1.2.4-v1.bin.enc",
+  "size": 1880080,
+  "sha256": "c1ee0bb389ff0615a52fc1940697a3d3f52a683115a4ac7da0602e095cc18249",
+  "rollout_percent": 0,
   "canary_devices": [
     "D0CF132C4CA4",
     "DCB4D900C184"
